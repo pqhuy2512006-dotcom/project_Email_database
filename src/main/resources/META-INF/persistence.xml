@@ -10,9 +10,9 @@
 
         <properties>
             <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
-            <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:2501/postgres"/>
-            <property name="jakarta.persistence.jdbc.user" value="postgres"/>
-            <property name="jakarta.persistence.jdbc.password" value="Huy@2512006"/>
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://dpg-dcclg5k0916s7385u460-a:5432/murach_db_6v7x"/>
+            <property name="jakarta.persistence.jdbc.user" value="murach_db_6v7x_user"/>
+            <property name="jakarta.persistence.jdbc.password" value="xCIg0FURSPA1M1R8A90KWehs3Awqz95K"/>
 
             <property name="hibernate.hbm2ddl.auto" value="update"/>
             <property name="hibernate.show_sql" value="true"/>
